@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a150e69d80515e8b",
+    "title": "Clean",
+    "reward": 10,
+    "status": "confirmed",
+    "childId": "4095f40e45237cf5",
+    "parentId": "38584474604072e2",
+    "type": "one-time"
+  },
+  {
+    "id": "1f122f35f50dc73b",
+    "title": "Help",
+    "reward": 10,
+    "status": "completed",
+    "childId": "4095f40e45237cf5",
+    "parentId": "38584474604072e2",
+    "type": "recurring"
+  }
+]

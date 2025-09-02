@@ -1,0 +1,18 @@
+[
+  {
+    "id": "38584474604072e2",
+    "username": "Alina",
+    "password": "2001",
+    "role": "parent",
+    "parentId": null,
+    "coins": 0
+  },
+  {
+    "id": "4095f40e45237cf5",
+    "username": "Iva",
+    "password": "0000",
+    "role": "child",
+    "parentId": "38584474604072e2",
+    "coins": 0
+  }
+]

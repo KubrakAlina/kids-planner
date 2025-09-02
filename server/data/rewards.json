@@ -1,0 +1,18 @@
+[
+  {
+    "id": "c3b6f53510acfc9e",
+    "title": "Sweets",
+    "cost": 10,
+    "parentId": "38584474604072e2",
+    "type": "one-time",
+    "status": "received"
+  },
+  {
+    "id": "fa3d88f22e338128",
+    "title": "Movie",
+    "cost": 10,
+    "parentId": "38584474604072e2",
+    "type": "recurring",
+    "status": "new"
+  }
+]
