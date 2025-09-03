@@ -13,6 +13,22 @@
     "cost": 10,
     "parentId": "38584474604072e2",
     "type": "recurring",
-    "status": "new"
+    "status": "received"
+  },
+  {
+    "id": "fc6da4a99c3dcd8e",
+    "title": "123",
+    "cost": 10,
+    "parentId": "38584474604072e2",
+    "type": "one-time",
+    "status": "received"
+  },
+  {
+    "id": "1cb204aa298c2e1b",
+    "title": "153",
+    "cost": 10,
+    "parentId": "38584474604072e2",
+    "type": "recurring",
+    "status": "received"
   }
 ]
